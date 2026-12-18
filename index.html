@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#181221">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
   <title>SHÄLTA · A precision throwing game for Android</title>
   <meta name="description" content="Master the timing of each throw in three mountain landscapes. Play offline in Simple and Pro modes. In development for Android.">
   <link rel="canonical" href="https://shalta.khastech.ch/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://shalta.khastech.ch/">
   <meta property="og:image" content="https://shalta.khastech.ch/assets/sunset.jpg">
-  <script src="./gallery.js" defer></script>
+  <script src="./video.js" defer></script>
 </head>
 <body>
   <header>
@@ -41,29 +41,27 @@
         </div>
       </div>
     </section>
-    <section class="gallery wrap" id="gameplay" aria-label="Gameplay">
+    <section class="gameplay wrap" id="gameplay" aria-label="Gameplay">
       <div class="rule" aria-hidden="true"><i></i></div>
       <div class="stage">
         <figure>
-          <img id="shot" src="./assets/sunset.jpg" width="1920" height="1080" alt="A training dagger faces a wooden target across Sunset Pass in Simple mode.">
+          <div class="player">
+            <a class="poster" href="https://www.youtube.com/watch?v=eCKze0SyDjg" data-video="eCKze0SyDjg" aria-label="Play the SHÄLTA gameplay video from YouTube">
+              <img src="./assets/video.jpg" width="1280" height="720" alt="">
+              <span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5Z"/></svg></span>
+            </a>
+          </div>
           <figcaption>
-            <span id="location">Sunset Pass</span>
-            <span class="counter"><b id="number">01</b> / 03</span>
+            <span>The video loads from YouTube when you press play.</span>
+            <a href="https://www.youtube.com/watch?v=eCKze0SyDjg">Watch on YouTube <span aria-hidden="true">↗</span></a>
           </figcaption>
         </figure>
         <div class="details">
-          <div aria-live="polite" aria-atomic="true">
-            <p class="label" id="mode">Simple mode</p>
-            <h2 id="heading">Find your rhythm.</h2>
-            <p id="description">Start with a dagger. Hold a little longer for a distant target and release earlier for a closer one. The blade adjusts its spin for you. Chain bullseyes to build your score before three misses end the run.</p>
-          </div>
-          <div class="switch" hidden>
-            <button type="button" aria-label="Previous screenshot" data-step="-1">←</button>
-            <button type="button" aria-label="Next screenshot" data-step="1">→</button>
-          </div>
+          <p class="label">Simple and Pro</p>
+          <h2>Find your rhythm.</h2>
+          <p class="copy">Hold a little longer for a distant target and release earlier for a closer one. In Simple mode, the dagger adjusts its spin for you. In Pro mode, slide the pivot along a dagger or hatchet, or set a dart’s loft for targets up to 30 metres away.</p>
         </div>
       </div>
-      <noscript><p>In Pro mode, adjust the pivot of your dagger or hatchet, or try a dart. Targets can be up to 30 metres away.</p></noscript>
     </section>
     <section class="note wrap">
       <h2>Play offline.</h2>
